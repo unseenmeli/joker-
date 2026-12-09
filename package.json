@@ -1,0 +1,13 @@
+{
+  "name": "joker",
+  "version": "1.0.0",
+  "description": "Georgian card game Joker (ჯოკერი) - online multiplayer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
